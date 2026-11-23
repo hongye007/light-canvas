@@ -18,9 +18,12 @@
 
 [观看演示视频](https://youtu.be/HyWiI4yi5Bg)
 
-## 集成案例
+## 使用方
 
-OpenWeGo 是一个 AI 创作灵感和工具平台，提供完全免费的图片生成、图片编辑和提示词优化。它的自由画布用 Light Canvas 把提示词、参考素材和生成结果连成可视化工作流。[体验 OpenWeGo 自由画布](https://openwego.com/tools/infinite-canvas)
+| 使用方 | 使用场景 |
+| --- | --- |
+| [OpenWeGo](https://openwego.com/tools/infinite-canvas) | 在自由画布中将提示词、参考素材和生成结果连成可视化工作流。平台免费提供图片生成、图片编辑和提示词优化。 |
+| [pro.omilic.com](https://pro.omilic.com) | 在产品内嵌入 Light Canvas。 |
 
 ## 安装 React 组件
 

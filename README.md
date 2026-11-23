@@ -20,7 +20,10 @@
 
 ## Built with Light Canvas
 
-OpenWeGo is a platform for AI creative inspiration and tools, offering completely free image generation, image editing, and prompt refinement. Its Infinite Canvas uses Light Canvas to connect prompts, reference media, and generation results in a visual workflow. [Open the OpenWeGo Infinite Canvas](https://openwego.com/tools/infinite-canvas)
+| Project | How it uses Light Canvas |
+| --- | --- |
+| [OpenWeGo](https://openwego.com/tools/infinite-canvas) | Its Infinite Canvas connects prompts, reference media, and generation results in one workflow. OpenWeGo offers free image generation, image editing, and prompt refinement. |
+| [pro.omilic.com](https://pro.omilic.com) | Embeds Light Canvas in its product. |
 
 ## Install the React component
 
